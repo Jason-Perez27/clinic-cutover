@@ -4,7 +4,7 @@ A simulated healthcare data migration: moving a small clinic from its old patien
 
 > The clinic, its staff and all patients are fictional. No real patient data is used.
 
-**Status:** Milestone 1 of 5, discovery and setup.
+**Status:** Milestone 2 of 5, investigating and migrating the exports.
 
 ## Milestones
 

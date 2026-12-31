@@ -10,6 +10,9 @@ services:
       - "127.0.0.1:5433:5432"
     volumes:
       - pgdata:/var/lib/postgresql/data
+      # Read-only, so the database can load these files but never change them
+      - ./data/raw:/data/raw:ro
+      - ./sql:/sql:ro
 
 volumes:
   pgdata:
